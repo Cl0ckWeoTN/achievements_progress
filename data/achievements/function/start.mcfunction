@@ -1,0 +1,8 @@
+scoreboard objectives add two_by_two_progress trigger
+scoreboard objectives add monsters_hunted_progress trigger
+scoreboard objectives add adventuring_time_progress trigger
+scoreboard objectives add hot_tourist_destinations_progress trigger
+scoreboard objectives add a_balanced_diet_progress trigger
+scoreboard objectives add a_complete_catalogue_progress trigger
+scoreboard objectives add the_whole_pack_progress trigger
+scoreboard objectives add smithing_with_style_progress trigger

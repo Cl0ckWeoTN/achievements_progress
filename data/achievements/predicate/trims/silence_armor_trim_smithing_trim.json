@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "minecraft:type_specific/player": {
+      "advancements": {
+        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": {
+          "armor_trimmed_minecraft:silence_armor_trim_smithing_template_smithing_trim": true
+        }
+      }
+    }
+  }
+}

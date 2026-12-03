@@ -23,3 +23,7 @@ Use the following `/trigger` commands to check your missing requirements for eac
 * `/trigger mosnters_hunted_progress` — Kill all hostile mobs (*Monsters Hunted*)
 * `/trigger hot_tourist_destinations_progress` — Explore all Nether biomes (*Hot Tourist Destinations*)
 * `/trigger smithing_with_style_progress` — Apply all armor trims (*Smithing with Style*)
+
+## [CURSEFORGE LINK](https://www.curseforge.com/minecraft/data-packs/achievements-progress)
+
+
